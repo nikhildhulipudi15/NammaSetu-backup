@@ -1,0 +1,10 @@
+data/
+node_modules/
+.env
+.env.*
+!.env.example
+*.log
+*.tmp
+.demo.env
+.DS_Store
+Thumbs.db

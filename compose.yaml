@@ -1,0 +1,16 @@
+services:
+  nammasetu:
+    build: .
+    ports:
+      - "127.0.0.1:${NAMMASETU_HOST_PORT:-4173}:4173"
+    environment:
+      HOST: 0.0.0.0
+      PORT: 4173
+      NODE_ENV: production
+    volumes:
+      - nammasetu-data:/app/data
+    init: true
+    restart: unless-stopped
+
+volumes:
+  nammasetu-data:
